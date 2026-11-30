@@ -2,12 +2,20 @@
 
 Systematic literature review plus a reproducible benchmark of CNN-based crack classification and segmentation (e.g. MobileNet, U-Net encoder-decoders) on public masonry datasets.
 
-**Status:** scaffolding · **Author:** Hamzah Al-Zu'bi · **Licence:** MIT (code), data licences as stated in `data/`
+**Status:** Stage 0 (scope and protocol drafted) · **Author:** Hamzah Al-Zu'bi · **Licence:** MIT (code), data licences as stated in `data/`
+
+## Start here
+- `docs/PROTOCOL.md`: scope, research questions, review method
+- `docs/DRAFT_AUDIT.md`: audit of the current draft
+- `docs/TARGET_JOURNALS.md` and `docs/TIMELINE.md`: venue shortlist and effort estimates
+- `docs/WORKFLOW.md`: the stage-by-stage paper workflow
 
 ## Research questions
-1. Which architectures and datasets dominate masonry crack detection, and how are they evaluated?
-2. How do false-negative rates (e.g. the ~10% reported by Dais et al., 2021) vary across methods and surfaces?
-3. What is the cross-dataset generalisation gap, and which evaluation protocol should the field adopt?
+1. Which tasks, architectures, datasets and metrics are used in DL-based masonry crack detection, 2015–2026?
+2. What false-negative rates are reported, and how comparable are they?
+3. Which masonry-specific factors drive misses, and which mitigations are evidenced?
+4. How well do models generalise across masonry types, structures and sites?
+5. What minimal reporting and evaluation protocol would make masonry studies comparable?
 
 ## Repository layout
 ```
