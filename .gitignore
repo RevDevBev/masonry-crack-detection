@@ -1,0 +1,27 @@
+# data (never commit raw/client/patient data)
+data/raw/*
+data/interim/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+*.h5
+*.npz
+*.mat
+*.dzt
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+# outputs
+results/*
+!results/.gitkeep
+*.log
+# latex
+manuscript/build/
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+.DS_Store
